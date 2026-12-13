@@ -59,6 +59,8 @@ The category that didn't exist a year ago: video production exposed as agent ski
 - [spark-video](https://github.com/JohnKeating1997/spark-video) ⭐31, Skill: premise → screenplay → storyboard → render → review → final mp4, with consistent characters.
 - [video-research-mcp](https://github.com/Galbaz1/video-research-mcp) ⭐22, 51 research/analysis/media tools for Claude Code, including video analysis.
 - [saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) ⭐40, Skill for shipping a 20–45s SaaS demo video in Remotion.
+- [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) ⭐0, MCP server that turns long videos into branded, captioned vertical shorts; your AI picks the moments. Free, MIT, runs locally.
+- [slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp) ⭐0, MCP server that makes TikTok/Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Free, MIT, runs locally.
 
 
 </details>
