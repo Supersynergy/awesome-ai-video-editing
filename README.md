@@ -157,6 +157,7 @@ The category that didn't exist a year ago: video production exposed as agent ski
 - [beutl](https://github.com/b-editor/beutl) ⭐1.2k, Cross-platform compositing (C#).
 - [twick](https://github.com/ncounterspecialist/twick) ⭐522, AI video editor SDK: canvas timeline, drag-and-drop, AI captions.
 - [MasterSelects](https://github.com/Sportinger/MasterSelects) ⭐436, Real-time browser compositor incl. Gaussian splatting.
+- [WordCut](https://github.com/zzgtylor/WordCut) ⭐1 — Plan transcript cuts over MCP, then render audio or video locally with the CLI.
 
 
 </details>
