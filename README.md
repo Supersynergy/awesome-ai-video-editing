@@ -42,6 +42,7 @@ The category that didn't exist a year ago: video production exposed as agent ski
 - [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) ⭐1.9k, AI-native video production toolkit built specifically for Claude Code (ElevenLabs integration).
 - [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) ⭐1.9k, Drive DaVinci Resolve Studio from your agent: timeline, cuts, color.
 - [short-video-maker](https://github.com/gyoridavid/short-video-maker) ⭐1.3k, TikTok / Reels / Shorts generation via MCP + REST API.
+- [claude-motion-mcp-starter](https://github.com/tengbot/claude-motion-mcp-starter) ⭐0, MIT MCP starter configs (`https://mcp.nene.video/mcp`), read-only probe script, and storyboard JSONs for 60fps code-rendered motion graphics & transparent Alpha WebM (free preview tools + 0-credit local Quick Edit; optional $9.90 one-time packs).
 - [douyin-mcp-server](https://github.com/yzfly/douyin-mcp-server) ⭐1.2k · archived, Douyin video ingest (watermark-free links + transcripts) as Claude skill/MCP.
 - [muapi-cli](https://github.com/SamurAIGPT/muapi-cli) ⭐1.0k, Terminal CLI + MCP server for 14 generative models (image/video/audio).
 - [vargHQ/sdk](https://github.com/vargHQ/sdk) ⭐332, "JSX for videos": one TypeScript API for Kling, Flux, ElevenLabs, Veed. Built on Vercel AI SDK.
