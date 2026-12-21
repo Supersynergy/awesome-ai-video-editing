@@ -57,6 +57,7 @@ The category that didn't exist a year ago: video production exposed as agent ski
 - [SwiftClip](https://github.com/zz41354899/SwiftClip) ⭐40, Remotion templates + Claude Code workflow for storyboard-driven video.
 - [audiovisual-production-skills](https://github.com/rheadsh/audiovisual-production-skills) ⭐36, Claude Code skills for TouchDesigner & real-time graphics.
 - [spark-video](https://github.com/JohnKeating1997/spark-video) ⭐31, Skill: premise → screenplay → storyboard → render → review → final mp4, with consistent characters.
+- [Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) ⭐24 — Seedance text and reference-image video generation, including start and end frames, with task lookup through the metered Ace Data Cloud API.
 - [video-research-mcp](https://github.com/Galbaz1/video-research-mcp) ⭐22, 51 research/analysis/media tools for Claude Code, including video analysis.
 - [saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) ⭐40, Skill for shipping a 20–45s SaaS demo video in Remotion.
 
