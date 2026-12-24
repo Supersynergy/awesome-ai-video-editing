@@ -79,6 +79,7 @@ The category that didn't exist a year ago: video production exposed as agent ski
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) ⭐4.4k, Long-form YouTube → viral 9:16 shorts (open Opus Clip alternative).
 - [brainrot.js](https://github.com/noahgsolomon/brainrot.js) ⭐956, Text → video, brainrot style (Remotion).
 - [podcast-maker](https://github.com/FelippeChemello/podcast-maker) ⭐697, Newsletters → daily videos, fully automated.
+- [kshorts-studio](https://github.com/lsszz2100/kshorts-studio) ⭐76, Topic line → script, Korean TTS voice-over, scene images, subtitles, BGM and a finished 9:16 MP4 (Windows desktop, free engines, no API keys).
 
 
 </details>
